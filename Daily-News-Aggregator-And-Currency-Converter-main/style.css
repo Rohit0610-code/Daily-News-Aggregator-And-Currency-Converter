@@ -1,0 +1,278 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Devanagari', 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    padding-bottom: 0px;
+   
+}
+
+/* Header */
+header {
+    background: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Main Layout */
+main {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Top Section - Currency Converter */
+.container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    gap: 10px;
+}
+
+.container .head h2 {
+    color: #35424a;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.amount h3, 
+.msg h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.amount input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 150px;
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dropdown .From, 
+.dropdown .To {
+    text-align: center;
+}
+
+.dropdown select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100px;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #35424a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+form button:hover {
+    background-color: #456372;
+}
+
+/* News Section */
+#newspapers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.newspaper {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.newspaper img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.newspaper h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #35424a;
+}
+
+.newspaper ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.newspaper ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.newspaper ul li:last-child {
+    border-bottom: none;
+}
+
+/* Notes Section */
+#notes {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+}
+
+#notes h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #35424a;
+}
+
+#notes textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    resize: none;
+}
+
+#notes button {
+    padding: 10px 20px;
+    background-color: #35424a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#notes button:hover {
+    background-color: #456372;
+}
+
+/* Popup News Content */
+#click-content {
+    position: fixed;
+    top: 20%;
+    right: 20px;
+    width: 320px; /* Adjust width to fit two images per row */
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    z-index: 1000;
+    padding: 16px;
+    display: block; /* Ensure it's visible */
+}
+
+#click-content ul {
+    display: grid; /* Use grid layout */
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 10px; /* Spacing between grid items */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#click-content li {
+    display: flex;
+    flex-direction: column; /* Stack image and text */
+    align-items: center;
+    padding: 8px;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+#click-content img {
+    width: 100%; /* Full width within grid cell */
+    height: auto; /* Maintain aspect ratio */
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#click-content .content {
+    font-size: 0.8rem;
+    color: #555;
+    margin-top: 5px; /* Add spacing between image and text */
+    text-align: center;
+}
+#times,
+#guardian{
+
+        width: 100%; /* Full width of the parent container */
+        height: 100%; /* Full height of the parent container */
+        display: flex; /* Optional: for aligning children if needed */
+        justify-content: center;
+        align-items: center;
+        overflow: hidden; /* Hide any overflow to ensure clean layout */
+    }
+    
+#times img,
+#guardian im {
+        width: 100%; /* Scale image to fill width */
+        height: 100%; /* Scale image to fill height */
+        object-fit: cover; /* Ensures the image maintains aspect ratio while covering the container */
+        display: block; /* Removes any inline gap space */
+ }
+ footer{
+    background: #35424a;
+    color: #ffffff;
+    text-align: center;
+    font-size: 14px;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 3rem
+    
+ }
+    
+

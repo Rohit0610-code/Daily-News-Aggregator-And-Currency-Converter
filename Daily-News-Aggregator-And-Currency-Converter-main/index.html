@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Headlines</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+          integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap" 
+          rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Daily News Aggregator And Currency Converter</h1>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <!-- Top Section -->
+        <section class="top-section">
+            <!-- Currency Converter -->
+            <div class="container">
+                <div class="head">
+                    <h2>Currency Converter</h2>
+                </div>
+
+                <div class="amount">
+                    <form>
+                        <h3>Enter Amount</h3>
+                        <input value="100" type="text">
+                    </form>
+                </div>
+
+                <div class="dropdown">
+                    <div class="From">
+                        <p>From</p>
+                        <div class="select-cont">
+                            <img src="https://flagsapi.com/US/flat/32.png" />
+                            <select name="from"></select>
+                        </div>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                    <div class="To">
+                        <p>To</p>
+                        <div class="to-select">
+                           
+                            <img src="https://flagsapi.com/IN/flat/32.png">
+                            <select name="To"></select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="msg">
+                    <h3>1 USD = 80 INR</h3>
+                </div>
+                
+                <form>
+                    <button>Get Exchange Rate</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="newspapers">
+            <div class="newspaper" id="times">
+                <img class="pubs-img" src="https://img.etimg.com/photo/103941480.cms" alt="The Times">
+                <h2>The Times</h2>
+                <ul id="times-headlines"></ul>
+            </div>
+
+            <div class="newspaper" id="guardian">
+                <img style=" height: 100%; " src="https://upload.wikimedia.org/wikipedia/en/9/9d/The_Guardian_22_July_2025.jpg">
+     
+
+                <h2>The Guardian</h2>
+                <ul id="guardian-headlines"></ul>
+            </div>
+
+            <div class="newspaper" id="dainik-bhaskar">
+                <img src="https://rw-webpcache.readwhere.in/index.php?in=https://cache.epapr.in/resourcethumb/ffd9e190bfd63f63-418d0bb4-bdef3232-2d8a34d5-14c66bc16d92ce65_600.jpg" 
+                     loading="lazy" alt="Dainik Bhaskar">
+                <h2>Dainik Bhaskar</h2>
+                <ul id="dainik-bhaskar-headlines"></ul>
+            </div>
+
+            <div class="newspaper" id="vijayavani">
+                <img src="https://files.magzter.com/1603799540/1722721337/svg/1/thumb.jpg" class="jsx-3782833921 single__list__item__thumb">                <h2>Vijaya Vani</h2>
+            </div>
+        </section>
+
+        <!-- Notes Section -->
+        <section id="notes">
+            <h3>Notes</h3>
+            <textarea id="noteArea" placeholder="Write your notes here..."></textarea>
+            <button id="saveNote">Save Note</button>
+        </section>
+
+        <!-- Popup News Content -->
+        <div id="click-content">
+            <h2>Related News</h2>
+            <ul>
+                <li>
+                    <img src="https://via.placeholder.com/150" alt="News Image">
+                    <div class="content">Breaking news headline goes here.</div>
+                </li>
+                <li>
+                    <img src="https://via.placeholder.com/150" alt="News Image">
+                    <div class="content">Another important news update.</div>
+                </li>
+                <li>
+                    <img src="https://via.placeholder.com/150" alt="News Image">
+                    <div class="content">Short news update with an image.</div>
+                </li>
+            </ul>
+        </div>
+        
+        
+    </main>
+    <footer>
+        <p>© 2024 News Aggregator. All rights reserved.</p>
+        <p>Powered by GNews API, NewsAPI, and ExchangeRate API.</p>
+       
+        
+    </footer>
+    
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+    <script src="script3.js"></script>
+</body>
+
+</html>
